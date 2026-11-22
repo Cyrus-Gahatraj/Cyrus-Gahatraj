@@ -1,8 +1,8 @@
 <p align="center"><img src="assets/nvim.svg" alt="Cyrus's init.lua: co-founder at Textophy, builds languages, kernels and editors" width="100%" /></p>
 
 <p align="center">
-  <a href="https://textophy.me"><img src="https://img.shields.io/badge/Textophy-co--founder-1a1b26?style=flat-square&labelColor=7aa2f7" /></a>
-  <a href="mailto:hello@textophy.me"><img src="https://img.shields.io/badge/hello@textophy.me-1a1b26?style=flat-square&logo=maildotru&logoColor=7aa2f7" /></a>
+  <a href="https://textophy.me"><img src="https://img.shields.io/badge/Textophy-co--founder-1e1e2e?style=flat-square&labelColor=cba6f7" /></a>
+  <a href="mailto:hello@textophy.me"><img src="https://img.shields.io/badge/hello@textophy.me-1e1e2e?style=flat-square&logo=maildotru&logoColor=89b4fa" /></a>
 </p>
 
 ### `:Telescope projects`
@@ -19,5 +19,3 @@
 ### `:checkhealth`
 
 <p><img src="https://skillicons.dev/icons?i=c,cpp,go,lua,py,ts,nix,neovim,arch,linux,git&theme=dark" /></p>
-
-<sub><code>-- vim: set ft=markdown ts=2 sw=2 et:</code></sub>
