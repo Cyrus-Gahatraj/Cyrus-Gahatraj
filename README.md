@@ -7,14 +7,14 @@
 
 ### `:Telescope projects`
 
-| | Project | Description | |
-|:-:|---|---|:-:|
-| 🧬 | [**canto**](https://github.com/Cyrus-Gahatraj/canto) | A programming language, from lexer to runtime | `C++` |
-| 📝 | [**cleanvim**](https://github.com/Cyrus-Gahatraj/cleanvim) | A clean Neovim distro: sensible defaults, fast startup | `Lua` |
-| 💾 | [**bare_os**](https://github.com/Cyrus-Gahatraj/bare_os) | A tiny OS booted from bare metal | `asm` |
-| 🧠 | [**neural_c**](https://github.com/Cyrus-Gahatraj/neural_c) | Neural networks with no libraries | `C` |
-| 🌐 | [**chttp**](https://github.com/Cyrus-Gahatraj/chttp) | An HTTP server written in C | `C` |
-| 💭 | [**mindtix**](https://github.com/Cyrus-Gahatraj/mindtix) | A second brain that gets to know you | `JS` |
+| Project | Description | |
+|---|---|:-:|
+| [**canto**](https://github.com/Cyrus-Gahatraj/canto) | A programming language, from lexer to runtime | `C++` |
+| [**cleanvim**](https://github.com/Cyrus-Gahatraj/cleanvim) | A clean Neovim distro: sensible defaults, fast startup | `Lua` |
+| [**bare_os**](https://github.com/Cyrus-Gahatraj/bare_os) | A tiny OS booted from bare metal | `asm` |
+| [**neural_c**](https://github.com/Cyrus-Gahatraj/neural_c) | Neural networks with no libraries | `C` |
+| [**chttp**](https://github.com/Cyrus-Gahatraj/chttp) | An HTTP server written in C | `C` |
+| [**mindtix**](https://github.com/Cyrus-Gahatraj/mindtix) | A second brain that gets to know you | `JS` |
 
 ### `:checkhealth`
 
