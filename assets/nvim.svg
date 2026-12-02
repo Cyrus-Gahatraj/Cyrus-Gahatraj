@@ -16,11 +16,11 @@
 <text x="31.200000000000003" y="113" fill="#45475a">5</text>
 <text x="56" y="113"><tspan fill="#b4befe">  builds</tspan><tspan fill="#9399b2">   = </tspan><tspan fill="#9399b2">{ </tspan><tspan fill="#a6e3a1">&quot;languages&quot;</tspan><tspan fill="#9399b2">, </tspan><tspan fill="#a6e3a1">&quot;CLIs&quot;</tspan><tspan fill="#9399b2">, </tspan><tspan fill="#a6e3a1">&quot;editors&quot;</tspan><tspan fill="#9399b2"> }</tspan><tspan fill="#9399b2">,</tspan></text>
 <text x="31.200000000000003" y="134" fill="#45475a">4</text>
-<text x="56" y="134"><tspan fill="#b4befe">  stack</tspan><tspan fill="#9399b2">    = </tspan><tspan fill="#9399b2">{ </tspan><tspan fill="#a6e3a1">&quot;C&quot;</tspan><tspan fill="#9399b2">, </tspan><tspan fill="#a6e3a1">&quot;C++&quot;</tspan><tspan fill="#9399b2">, </tspan><tspan fill="#a6e3a1">&quot;Go&quot;</tspan><tspan fill="#9399b2">, </tspan><tspan fill="#a6e3a1">&quot;Lua&quot;</tspan><tspan fill="#9399b2">, </tspan><tspan fill="#a6e3a1">&quot;Nix&quot;</tspan><tspan fill="#9399b2"> }</tspan><tspan fill="#9399b2">,</tspan></text>
+<text x="56" y="134"><tspan fill="#b4befe">  stack</tspan><tspan fill="#9399b2">    = </tspan><tspan fill="#9399b2">{ </tspan><tspan fill="#a6e3a1">&quot;C&quot;</tspan><tspan fill="#9399b2">, </tspan><tspan fill="#a6e3a1">&quot;Go&quot;</tspan><tspan fill="#9399b2">, </tspan><tspan fill="#a6e3a1">&quot;Rust&quot;</tspan><tspan fill="#9399b2">, </tspan><tspan fill="#a6e3a1">&quot;Python&quot;</tspan><tspan fill="#9399b2">, </tspan><tspan fill="#a6e3a1">&quot;Lua&quot;</tspan><tspan fill="#9399b2"> }</tspan><tspan fill="#9399b2">,</tspan></text>
 <text x="31.200000000000003" y="155" fill="#45475a">3</text>
 <text x="56" y="155"><tspan fill="#b4befe">  editor</tspan><tspan fill="#9399b2">   = </tspan><tspan fill="#a6e3a1">&quot;neovim&quot;</tspan><tspan fill="#9399b2">,</tspan><tspan fill="#7f849c">   -- obviously cleanvim</tspan></text>
 <text x="31.200000000000003" y="176" fill="#45475a">2</text>
-<text x="56" y="176"><tspan fill="#b4befe">  os</tspan><tspan fill="#9399b2">       = </tspan><tspan fill="#a6e3a1">&quot;Arch Linux + Hyprland&quot;</tspan><tspan fill="#9399b2">,</tspan></text>
+<text x="56" y="176"><tspan fill="#b4befe">  os</tspan><tspan fill="#9399b2">       = </tspan><tspan fill="#a6e3a1">&quot;Omarchy (Arch + Hyprland)&quot;</tspan><tspan fill="#9399b2">,</tspan></text>
 <text x="31.200000000000003" y="197" fill="#45475a">1</text>
 <text x="56" y="197"><tspan fill="#b4befe">  now</tspan><tspan fill="#9399b2">      = </tspan><tspan fill="#a6e3a1">&quot;working on Textophy&quot;</tspan><tspan fill="#9399b2">,</tspan></text>
 <text x="31.200000000000003" y="218" fill="#fab387">9</text>

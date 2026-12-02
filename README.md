@@ -18,4 +18,4 @@
 
 ### `:checkhealth`
 
-<p><img src="https://skillicons.dev/icons?i=c,cpp,go,lua,py,ts,nix,neovim,arch,linux,git&theme=dark" /></p>
+<p><img src="https://skillicons.dev/icons?i=c,cpp,go,rust,py,lua,neovim,arch,linux,git&theme=dark" /></p>
