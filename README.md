@@ -1,4 +1,4 @@
-<p align="center"><img src="assets/nvim.svg" alt="Cyrus's init.lua: co-founder at Textophy, builds languages, kernels and editors" width="100%" /></p>
+<p align="center"><img src="assets/nvim.svg" alt="Cyrus's init.lua: co-founder at Textophy, builds languages, editors and startups" width="100%" /></p>
 
 <p align="center">
   <a href="https://textophy.me"><img src="https://img.shields.io/badge/Textophy-co--founder-1e1e2e?style=flat-square&labelColor=cba6f7" /></a>
