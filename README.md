@@ -9,6 +9,7 @@
 
 | Project | Description | |
 |---|---|:-:|
+| [**textophy**](https://textophy.me) | Everything you read, remembered: highlights, notes and co-reading circles | `Go` |
 | [**canto**](https://github.com/Cyrus-Gahatraj/canto) | A programming language, from lexer to runtime | `C++` |
 | [**cleanvim**](https://github.com/Cyrus-Gahatraj/cleanvim) | A clean Neovim distro: sensible defaults, fast startup | `Lua` |
 | [**bare_os**](https://github.com/Cyrus-Gahatraj/bare_os) | A tiny OS booted from bare metal | `asm` |
